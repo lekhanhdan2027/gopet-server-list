@@ -1,1 +1,1 @@
-GoPet AnPI|bglcg-42-114-189-194.run.pinggy-free.link:33451
+GoPet AnPI|bglcg-42-114-189-194.run.pinggy-free.link:33451;GOPET TEST|frp.freefrp.net:29195
